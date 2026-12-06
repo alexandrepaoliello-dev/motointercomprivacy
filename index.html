@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidade do aplicativo Moto Intercom (br.com.motointercom), desenvolvido por Carvalho Soft.">
+  <meta name="author" content="Carvalho Soft">
+  <meta name="theme-color" content="#212121">
+  <title>Política de Privacidade — Moto Intercom | Carvalho Soft</title>
+  <style>
+    :root {
+      --bg: #F8F9FA;
+      --surface: #FFFFFF;
+      --surface-muted: #F2F2F7;
+      --primary: #212121;
+      --accent: #007AFF;
+      --accent-soft: rgba(0, 122, 255, 0.10);
+      --success: #248A3D;
+      --success-soft: rgba(52, 199, 89, 0.14);
+      --warning: #B25000;
+      --warning-soft: rgba(255, 149, 0, 0.14);
+      --text-primary: #1C1C1E;
+      --text-secondary: #525257;
+      --divider: #E5E5EA;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111214;
+        --surface: #1C1C1E;
+        --surface-muted: #2C2C2E;
+        --primary: #F2F2F7;
+        --accent: #409CFF;
+        --accent-soft: rgba(64, 156, 255, 0.16);
+        --success: #32D74B;
+        --success-soft: rgba(50, 215, 75, 0.15);
+        --warning: #FF9F0A;
+        --warning-soft: rgba(255, 159, 10, 0.16);
+        --text-primary: #F5F5F7;
+        --text-secondary: #AEAEB2;
+        --divider: #38383A;
+        --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    /* Top Header */
+    .topbar {
+      background: #212121;
+      color: #FFFFFF;
+      padding: 28px 20px 36px;
+      border-bottom: 3px solid #007AFF;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .topbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #007AFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: -0.5px;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #AEAEB2;
+      font-weight: 700;
+      display: block;
+    }
+
+    .brand-app {
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: 0.3px;
+    }
+
+    /* Language Switcher */
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.10);
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: #D1D1D6;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: #007AFF;
+      color: #FFFFFF;
+    }
+
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 800;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 14px;
+      color: #D1D1D6;
+      margin-top: 10px;
+    }
+
+    .hero-meta span strong {
+      color: #FFFFFF;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 920px;
+      margin: -18px auto 48px;
+      padding: 0 16px;
+    }
+
+    /* Quick Summary Cards (UX First) */
+    .tldr-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .tldr-card {
+      background: var(--surface);
+      border: 1px solid var(--divider);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .tldr-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .tag-green {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .tag-blue {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .tag-amber {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    .tldr-card h2 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .tldr-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Main Policy Card */
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--divider);
+      border-radius: var(--radius);
+      padding: clamp(22px, 4vw, 40px);
+      box-shadow: var(--shadow);
+    }
+
+    /* Table of Contents */
+    .toc {
+      background: var(--surface-muted);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      margin-bottom: 32px;
+      border: 1px solid var(--divider);
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 800;
+      color: var(--text-secondary);
+    }
+
+    .toc-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 6px 16px;
+      font-size: 14px;
+    }
+
+    /* Sections */
+    section {
+      padding-top: 26px;
+      margin-top: 26px;
+      border-top: 1px solid var(--divider);
+    }
+
+    section:first-of-type {
+      padding-top: 0;
+      margin-top: 0;
+      border-top: 0;
+    }
+
+    section h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    section h3 {
+      margin: 18px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong, p strong {
+      color: var(--text-primary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-muted);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--divider);
+    }
+
+    /* Callouts */
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+    }
+
+    .callout.warning {
+      border-left-color: var(--warning);
+      background: var(--warning-soft);
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* Permissions Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--divider);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface-muted);
+      color: var(--text-primary);
+      font-weight: 700;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--divider);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--divider);
+      color: var(--text-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      background: var(--surface-muted);
+      border: 1px solid var(--divider);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .contact-cta {
+      display: inline-block;
+      background: #007AFF;
+      color: #FFFFFF !important;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none !important;
+      transition: opacity 0.2s ease;
+    }
+
+    .contact-cta:hover {
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 920px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    /* Language visibility */
+    .lang-pane {
+      display: none;
+    }
+
+    .lang-pane.active {
+      display: block;
+    }
+
+    @media print {
+      .topbar {
+        background: #FFFFFF;
+        color: #000000;
+        border-bottom: 2px solid #000000;
+      }
+      .brand-app, .hero-title, .hero-meta span strong {
+        color: #000000;
+      }
+      .hero-meta, .brand-name {
+        color: #333333;
+      }
+      .lang-switcher, .toc {
+        display: none;
+      }
+      .policy-card, .tldr-card {
+        box-shadow: none;
+        border-color: #CCCCCC;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-row">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">MI</div>
+          <div>
+            <span class="brand-name">Carvalho Soft</span>
+            <span class="brand-app">Moto Intercom</span>
+          </div>
+        </div>
+        <div class="lang-switcher" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+
+      <h1 class="hero-title" id="hero-title">Política de Privacidade</h1>
+      <div class="hero-meta">
+        <span><strong>Aplicativo / App:</strong> Moto Intercom (<code>br.com.motointercom</code>)</span>
+        <span><strong>Desenvolvedor / Developer:</strong> Carvalho Soft</span>
+        <span><strong>Última atualização / Updated:</strong> <time datetime="2026-12-06" id="hero-date">06 de Dezembro de 2026</time></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== PORTUGUÊS (DEFAULT VISIBLE) ==================== -->
+    <div class="lang-pane active" id="pane-pt" lang="pt-BR">
+      <div class="tldr-grid" aria-label="Resumo rápido de privacidade">
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">Sem servidores próprios</span>
+          <h2>Áudio efêmero e local</h2>
+          <p>Sua voz é transmitida apenas na rede Wi-Fi/Hotspot local para o grupo conectado. Nunca gravamos ou enviamos áudio para servidores externos.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">Zero conta obrigatória</span>
+          <h2>Sem cadastro pessoal</h2>
+          <p>Não exigimos e-mail, telefone ou senha. Você escolhe apenas um nome de exibição e um PIN temporário para entrar no grupo local.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-blue">Publicidade (versão Gratuita)</span>
+          <h2>Google AdMob</h2>
+          <p>A versão gratuita exibe anúncios via Google AdMob, que pode coletar identificadores de publicidade. A versão PRO não possui anúncios.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-amber">Transparência de rede</span>
+          <h2>Use em rede confiável</h2>
+          <p>O tráfego de voz na rede local não usa criptografia de ponta a ponta. Utilize sempre Wi-Fi privado ou Hotspot protegido por senha.</p>
+        </div>
+      </div>
+
+      <article class="policy-card">
+        <nav class="toc" aria-label="Índice">
+          <p class="toc-title">Índice rápido</p>
+          <ul class="toc-list">
+            <li><a href="#pt-intro">1. Visão Geral</a></li>
+            <li><a href="#pt-dados">2. Dados Processados e Finalidades</a></li>
+            <li><a href="#pt-permissoes">3. Permissões do Sistema Android</a></li>
+            <li><a href="#pt-terceiros">4. Serviços de Terceiros (AdMob)</a></li>
+            <li><a href="#pt-seguranca">5. Segurança e Armazenamento Local</a></li>
+            <li><a href="#pt-retencao">6. Retenção, Exclusão e Direitos (LGPD)</a></li>
+            <li><a href="#pt-criancas">7. Privacidade de Crianças</a></li>
+            <li><a href="#pt-alteracoes">8. Alterações e Contato</a></li>
+          </ul>
+        </nav>
+
+        <section id="pt-intro">
+          <h2><span class="sec-num">1</span> Visão Geral</h2>
+          <p>
+            A <strong>Carvalho Soft</strong> respeita a sua privacidade. Esta Política de Privacidade explica de forma clara e transparente como o aplicativo <strong>Moto Intercom</strong> (pacote Android <code>br.com.motointercom</code>) trata informações durante a comunicação por voz entre motociclistas via rede local (Wi-Fi / Ponto de Acesso Pessoal) e dispositivos Bluetooth.
+          </p>
+          <p>
+            O aplicativo foi projetado com foco em <strong>comunicação local e offline</strong> (sem dependência de servidores da Carvalho Soft para trafegar voz) e em <strong>minimização de dados</strong>.
+          </p>
+        </section>
+
+        <section id="pt-dados">
+          <h2><span class="sec-num">2</span> Dados Processados e Finalidades</h2>
+
+          <h3>2.1. Áudio do Microfone (Processamento Efêmero)</h3>
+          <ul>
+            <li><strong>O que é capturado:</strong> Fluxo de voz em tempo real capturado pelo microfone do aparelho ou headset Bluetooth pareado.</li>
+            <li><strong>Como é usado:</strong> Processado localmente na memória do dispositivo (detecção de voz VOX, atenuação de ruído e ganho de áudio) e transmitido diretamente pela rede local (TCP/UDP) apenas para os participantes conectados no mesmo grupo.</li>
+            <li><strong>Armazenamento:</strong> <strong>Nenhum áudio é gravado, salvo em arquivo ou enviado a servidores da Carvalho Soft.</strong> Os buffers temporários são descartados imediatamente após a reprodução ou ao encerrar o serviço.</li>
+          </ul>
+
+          <h3>2.2. Nome de Exibição, PIN do Grupo e Rede Local</h3>
+          <ul>
+            <li><strong>Nome e PIN:</strong> O nome informado por você (ou, se vazio, o modelo do dispositivo informado pelo sistema) e o PIN do grupo são usados exclusivamente para identificar participantes e descobrir o piloto (host) na mesma rede Wi-Fi/Hotspot.</li>
+            <li><strong>Endereço IP local e qualidade de sinal (RSSI):</strong> Utilizados tecnicamente para estabelecer a comunicação ponto a ponto na rede local e exibir a qualidade de sinal entre participantes.</li>
+            <li><strong>Lista de bloqueio na sessão (BAN):</strong> Caso o piloto (host) bloqueie um participante durante uma sessão ativa, o nome e o IP local desse participante são mantidos apenas na memória RAM durante a sessão atual para impedir reconexão imediata, sendo apagados ao encerrar o intercomunicador.</li>
+          </ul>
+
+          <h3>2.3. Preferências Locais do Aplicativo</h3>
+          <p>
+            O aplicativo armazena localmente no dispositivo (via <code>SharedPreferences</code>, com backup em nuvem desativado via <code>allowBackup="false"</code>) apenas:
+          </p>
+          <ul>
+            <li>O idioma escolhido na interface (Português, Inglês ou Espanhol);</li>
+            <li>A preferência de não exibir novamente a janela inicial de instruções de uso.</li>
+          </ul>
+
+          <h3>2.4. Dados de Localização Geográfica</h3>
+          <p>
+            O Moto Intercom <strong>não coleta, não armazena e não transmite sua localização GPS</strong>, trajetos ou histórico de deslocamento. A permissão de localização é solicitada apenas por exigência técnica do sistema Android para leitura de parâmetros de rede Wi-Fi local (como descoberta na rede e intensidade de sinal).
+          </p>
+        </section>
+
+        <section id="pt-permissoes">
+          <h2><span class="sec-num">3</span> Permissões do Sistema Android</h2>
+          <p>A tabela abaixo detalha todas as permissões utilizadas pelo aplicativo e sua estrita finalidade funcional:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Permissão Android</th>
+                  <th>Finalidade Técnica</th>
+                  <th>Envio a Servidores</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>RECORD_AUDIO</code><br><code>MODIFY_AUDIO_SETTINGS</code></td>
+                  <td>Capturar voz pelo microfone, aplicar filtro/VOX e rotear áudio entre viva-voz, fone e headset.</td>
+                  <td>Não (apenas rede local entre participantes)</td>
+                </tr>
+                <tr>
+                  <td><code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code><br><code>BLUETOOTH_CONNECT</code></td>
+                  <td>Detectar e direcionar áudio de chamada para fones e intercomunicadores Bluetooth pareados.</td>
+                  <td>Não</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_WIFI_STATE</code><br><code>CHANGE_WIFI_MULTICAST_STATE</code><br><code>ACCESS_NETWORK_STATE</code></td>
+                  <td>Descobrir o dispositivo Piloto na rede local via broadcast UDP e monitorar a intensidade do sinal Wi-Fi (RSSI).</td>
+                  <td>Não</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code><br><code>NEARBY_WIFI_DEVICES</code></td>
+                  <td>Exigência do sistema Android para acesso a informações técnicas de Wi-Fi e descoberta de dispositivos próximos (<code>neverForLocation</code> no Android 13+).</td>
+                  <td>Não (GPS não é coletado)</td>
+                </tr>
+                <tr>
+                  <td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_MICROPHONE</code><br><code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code><br><code>POST_NOTIFICATIONS</code><br><code>WAKE_LOCK</code></td>
+                  <td>Manter a comunicação por voz ativa com a tela bloqueada/apagada, exibindo notificação persistente ao usuário conforme exigido pelo Android.</td>
+                  <td>Não</td>
+                </tr>
+                <tr>
+                  <td><code>INTERNET</code><br><code>com.google.android.gms.permission.AD_ID</code></td>
+                  <td>Comunicação em rede local (sockets TCP/UDP) e carregamento de anúncios via Google AdMob na versão gratuita.</td>
+                  <td>Apenas SDK Google AdMob (versão gratuita)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="pt-terceiros">
+          <h2><span class="sec-num">4</span> Serviços de Terceiros e Publicidade</h2>
+          <p>
+            O Moto Intercom é distribuído nas modalidades <strong>Gratuita (com anúncios)</strong> e <strong>PRO (sem anúncios)</strong>:
+          </p>
+          <ul>
+            <li><strong>Versão Gratuita:</strong> Utiliza o SDK <strong>Google AdMob</strong> (Google Mobile Ads / Google Play Services) para exibir banners publicitários e avisos de intervalo de anúncio. Para viabilizar e medir esses anúncios, o Google pode coletar automaticamente informações do dispositivo, endereço IP público, dados de interação com anúncios, diagnósticos e o <strong>ID de Publicidade do Android (Advertising ID)</strong>.</li>
+            <li><strong>Versão PRO:</strong> Não inicializa o SDK de anúncios, não exibe publicidade e não utiliza o ID de Publicidade.</li>
+          </ul>
+          <p>
+            A Carvalho Soft não possui acesso aos dados individuais coletados pelo Google AdMob. Para saber como o Google trata essas informações e como gerenciar anúncios personalizados, consulte:
+          </p>
+          <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a></li>
+            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Como o Google usa informações de apps que utilizam seus serviços</a></li>
+            <li><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Configurações de Anúncios do Google</a></li>
+          </ul>
+        </section>
+
+        <section id="pt-seguranca">
+          <h2><span class="sec-num">5</span> Segurança e Armazenamento Local</h2>
+          <div class="callout warning">
+            <strong>Aviso importante sobre criptografia na rede local</strong>
+            Para garantir baixa latência em comunicação em tempo real entre celulares na mesma rede Wi-Fi ou Hotspot, o tráfego local de voz e controle via sockets TCP/UDP <strong>não possui criptografia de ponta a ponta</strong>. Recomenda-se utilizar o Moto Intercom exclusivamente em redes Wi-Fi privadas ou via Ponto de Acesso pessoal protegido por senha forte.
+          </div>
+          <ul>
+            <li><strong>Sem banco de dados em nuvem:</strong> A Carvalho Soft não mantém contas de usuário, perfis ou servidores de armazenamento para este aplicativo.</li>
+            <li><strong>Backup desabilitado:</strong> O manifesto do app configura <code>android:allowBackup="false"</code>, impedindo a cópia automática de preferências locais para serviços de backup externos.</li>
+          </ul>
+        </section>
+
+        <section id="pt-retencao">
+          <h2><span class="sec-num">6</span> Retenção, Exclusão de Dados e Seus Direitos (LGPD)</h2>
+          <p>
+            Em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong> e demais legislações aplicáveis (como o GDPR e a política de Segurança de Dados do Google Play):
+          </p>
+          <ul>
+            <li><strong>Exclusão de dados locais:</strong> Como não há contas nem armazenamento em servidor, você pode apagar todas as preferências locais a qualquer momento em <em>Configurações do Android &gt; Aplicativos &gt; Moto Intercom &gt; Limpar dados</em> ou desinstalando o aplicativo.</li>
+            <li><strong>Controle do ID de Publicidade:</strong> Na versão gratuita, você pode redefinir ou excluir o ID de Publicidade do Android nas configurações do sistema (<em>Configurações &gt; Privacidade / Google &gt; Anúncios</em>).</li>
+            <li><strong>Direitos do titular:</strong> Você pode solicitar esclarecimentos, confirmação de tratamento ou informações adicionais entrando em contato pelo e-mail <a href="mailto:carvalhosoft.support@gmail.com">carvalhosoft.support@gmail.com</a>.</li>
+          </ul>
+        </section>
+
+        <section id="pt-criancas">
+          <h2><span class="sec-num">7</span> Privacidade de Crianças e Adolescentes</h2>
+          <p>
+            O Moto Intercom destina-se a um público adulto (motociclistas e passageiros em ambiente adulto) e não é direcionado a crianças menores de 13 anos (ou idade mínima equivalente em sua jurisdição). Não coletamos intencionalmente dados pessoais de menores. Caso acredite que uma criança tenha fornecido alguma informação por meio de serviços de terceiros no app, entre em contato conosco para assistência imediata.
+          </p>
+        </section>
+
+        <section id="pt-alteracoes">
+          <h2><span class="sec-num">8</span> Alterações e Contato</h2>
+          <p>
+            Esta Política de Privacidade pode ser atualizada periodicamente para refletir evoluções técnicas do aplicativo (como futuras implementações de compras no app ou melhorias de segurança) ou exigências legais. A data de última atualização no topo desta página indicará sempre a versão vigente.
+          </p>
+          <div class="contact-box">
+            <div>
+              <strong>Carvalho Soft — Suporte e Privacidade</strong><br>
+              <span>E-mail de contato: <a href="mailto:carvalhosoft.support@gmail.com">carvalhosoft.support@gmail.com</a></span>
+            </div>
+            <a class="contact-cta" href="mailto:carvalhosoft.support@gmail.com?subject=Privacidade%20-%20Moto%20Intercom">Enviar e-mail ao suporte</a>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <div class="lang-pane" id="pane-en" lang="en">
+      <div class="tldr-grid" aria-label="Privacy quick summary">
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">No Developer Servers</span>
+          <h2>Ephemeral Local Audio</h2>
+          <p>Your voice is streamed directly over your local Wi-Fi/Hotspot to connected riders only. We never record or upload voice data to any server.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">No Account Required</span>
+          <h2>Zero Registration</h2>
+          <p>No email, phone number, or password is required. You only set a display name and a temporary Group PIN for the local session.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-blue">Ads (Free Version)</span>
+          <h2>Google AdMob</h2>
+          <p>The free version displays ads via Google AdMob, which may collect the Android Advertising ID. The PRO version contains no ads.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-amber">Network Transparency</span>
+          <h2>Use Trusted Networks</h2>
+          <p>Local network audio sockets are not end-to-end encrypted. Always use a private Wi-Fi network or password-protected personal hotspot.</p>
+        </div>
+      </div>
+
+      <article class="policy-card">
+        <nav class="toc" aria-label="Table of Contents">
+          <p class="toc-title">Quick Navigation</p>
+          <ul class="toc-list">
+            <li><a href="#en-intro">1. Overview</a></li>
+            <li><a href="#en-data">2. Data Processed &amp; Purposes</a></li>
+            <li><a href="#en-permissions">3. Android Permissions</a></li>
+            <li><a href="#en-thirdparty">4. Third-Party Services (AdMob)</a></li>
+            <li><a href="#en-security">5. Security &amp; Local Storage</a></li>
+            <li><a href="#en-rights">6. Retention, Deletion &amp; Rights</a></li>
+            <li><a href="#en-children">7. Children's Privacy</a></li>
+            <li><a href="#en-contact">8. Changes &amp; Contact</a></li>
+          </ul>
+        </nav>
+
+        <section id="en-intro">
+          <h2><span class="sec-num">1</span> Overview</h2>
+          <p>
+            <strong>Carvalho Soft</strong> respects your privacy. This Privacy Policy explains how the <strong>Moto Intercom</strong> Android application (package <code>br.com.motointercom</code>) handles information during local voice intercom sessions over Wi-Fi / Personal Hotspot and Bluetooth headsets.
+          </p>
+          <p>
+            The app is engineered for <strong>offline local-network communication</strong> (with no Carvalho Soft backend servers) and strict <strong>data minimization</strong>.
+          </p>
+        </section>
+
+        <section id="en-data">
+          <h2><span class="sec-num">2</span> Data Processed &amp; Purposes</h2>
+          <h3>2.1. Microphone Audio (Ephemeral Processing)</h3>
+          <ul>
+            <li><strong>What is captured:</strong> Real-time voice audio from your device microphone or paired Bluetooth headset.</li>
+            <li><strong>Purpose:</strong> Processed locally in memory (VOX voice detection, noise filtering, gain) and streamed over your local network (TCP/UDP) solely to connected group participants.</li>
+            <li><strong>Storage:</strong> <strong>Audio is never recorded, saved to disk, or sent to Carvalho Soft servers.</strong> Temporary audio buffers are discarded immediately after playback or when the service stops.</li>
+          </ul>
+
+          <h3>2.2. Display Name, Group PIN &amp; Local Network</h3>
+          <ul>
+            <li><strong>Display Name &amp; PIN:</strong> Your chosen display name (or device model if left blank) and Group PIN are shared only within the active local Wi-Fi/Hotspot session to identify participants and discover the Pilot (host).</li>
+            <li><strong>Local IP &amp; Wi-Fi Signal (RSSI):</strong> Used strictly to establish peer-to-peer local sockets and show connection signal percentages.</li>
+            <li><strong>Session Block List (BAN):</strong> If the Pilot blocks a participant, that participant's name and local IP are held solely in RAM for the duration of the active session and cleared upon stopping the intercom.</li>
+          </ul>
+
+          <h3>2.3. Local App Preferences</h3>
+          <p>Stored locally on-device via <code>SharedPreferences</code> (with cloud backup disabled via <code>allowBackup="false"</code>):</p>
+          <ul>
+            <li>Selected interface language (PT, EN, or ES);</li>
+            <li>Preference for hiding the first-run instructions dialog.</li>
+          </ul>
+
+          <h3>2.4. Geographic Location</h3>
+          <p>
+            Moto Intercom <strong>does not collect, store, or transmit GPS coordinates</strong> or travel routes. Location permissions are requested solely because the Android OS requires them to access local Wi-Fi connection metadata (such as RSSI and local discovery).
+          </p>
+        </section>
+
+        <section id="en-permissions">
+          <h2><span class="sec-num">3</span> Android Permissions</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Android Permission</th>
+                  <th>Technical Purpose</th>
+                  <th>Sent to Servers?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code></td>
+                  <td>Capture voice, apply local VOX/noise filters, and manage audio routing.</td>
+                  <td>No (local network only)</td>
+                </tr>
+                <tr>
+                  <td><code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>, <code>BLUETOOTH_CONNECT</code></td>
+                  <td>Detect and route voice communication audio to paired Bluetooth headsets/intercoms.</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>, <code>ACCESS_NETWORK_STATE</code></td>
+                  <td>Local UDP discovery of the Pilot host and Wi-Fi signal strength (RSSI) calculation.</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>NEARBY_WIFI_DEVICES</code></td>
+                  <td>Required by Android OS for local Wi-Fi scanning/metadata (<code>neverForLocation</code> on Android 13+).</td>
+                  <td>No (GPS not collected)</td>
+                </tr>
+                <tr>
+                  <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code></td>
+                  <td>Keep voice communication running reliably with the screen off and display the required persistent notification.</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td><code>INTERNET</code>, <code>AD_ID</code></td>
+                  <td>Local socket networking and loading advertisements via Google AdMob in the Free version.</td>
+                  <td>Google AdMob SDK only (Free version)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="en-thirdparty">
+          <h2><span class="sec-num">4</span> Third-Party Services &amp; Advertising</h2>
+          <ul>
+            <li><strong>Free Version:</strong> Uses <strong>Google AdMob</strong> to display banner ads and spoken ad breaks. Google may collect device identifiers (Android Advertising ID), IP address, diagnostics, and ad interaction data in accordance with Google's Privacy Policy.</li>
+            <li><strong>PRO Version:</strong> Does not initialize Google AdMob, displays no ads, and does not use the Advertising ID.</li>
+          </ul>
+          <p>Review Google's policies and opt-out tools at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</p>
+        </section>
+
+        <section id="en-security">
+          <h2><span class="sec-num">5</span> Security &amp; Local Storage</h2>
+          <div class="callout warning">
+            <strong>Local Network Encryption Notice</strong>
+            For ultra-low latency voice transmission, local TCP/UDP sockets between devices are <strong>not end-to-end encrypted</strong>. Please use Moto Intercom only on trusted private Wi-Fi networks or password-protected personal hotspots.
+          </div>
+          <p>No cloud database or user accounts exist, and <code>android:allowBackup="false"</code> prevents local preferences from being backed up to external servers.</p>
+        </section>
+
+        <section id="en-rights">
+          <h2><span class="sec-num">6</span> Retention, Deletion &amp; Your Rights</h2>
+          <ul>
+            <li><strong>Deleting Local Data:</strong> Clear app storage in Android Settings or uninstall the app to remove all local preferences.</li>
+            <li><strong>Advertising ID Control:</strong> Reset or delete your Advertising ID in <em>Android Settings &gt; Privacy / Google &gt; Ads</em>.</li>
+            <li><strong>Privacy Inquiries (GDPR / LGPD):</strong> Contact <a href="mailto:carvalhosoft.support@gmail.com">carvalhosoft.support@gmail.com</a> for any questions or data rights requests.</li>
+          </ul>
+        </section>
+
+        <section id="en-children">
+          <h2><span class="sec-num">7</span> Children's Privacy</h2>
+          <p>Moto Intercom is intended for adult motorcycle riders and passengers and is not directed to children under 13 (or the minimum legal age in your jurisdiction). We do not knowingly collect personal data from children.</p>
+        </section>
+
+        <section id="en-contact">
+          <h2><span class="sec-num">8</span> Changes &amp; Contact</h2>
+          <p>We may update this Privacy Policy from time to time. Changes take effect once posted with an updated revision date above.</p>
+          <div class="contact-box">
+            <div>
+              <strong>Carvalho Soft — Privacy &amp; Support</strong><br>
+              <span>Email: <a href="mailto:carvalhosoft.support@gmail.com">carvalhosoft.support@gmail.com</a></span>
+            </div>
+            <a class="contact-cta" href="mailto:carvalhosoft.support@gmail.com?subject=Privacy%20-%20Moto%20Intercom">Contact Support</a>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <!-- ==================== ESPAÑOL ==================== -->
+    <div class="lang-pane" id="pane-es" lang="es">
+      <div class="tldr-grid" aria-label="Resumen rápido de privacidad">
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">Sin servidores propios</span>
+          <h2>Audio efímero y local</h2>
+          <p>Tu voz se transmite únicamente en la red Wi-Fi/Hotspot local al grupo conectado. Nunca grabamos ni subimos audio a servidores externos.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-green">Sin registro obligatorio</span>
+          <h2>Sin cuenta personal</h2>
+          <p>No pedimos correo, teléfono ni contraseña. Solo eliges un nombre visible y un PIN temporal de grupo para la sesión local.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-blue">Publicidad (versión Gratuita)</span>
+          <h2>Google AdMob</h2>
+          <p>La versión gratuita muestra anuncios mediante Google AdMob, que puede recopilar el ID de publicidad. La versión PRO no tiene anuncios.</p>
+        </div>
+        <div class="tldr-card">
+          <span class="tldr-tag tag-amber">Transparencia de red</span>
+          <h2>Usa redes de confianza</h2>
+          <p>El tráfico local de audio no tiene cifrado de extremo a extremo. Utiliza siempre una red Wi-Fi privada o Hotspot protegido con contraseña.</p>
+        </div>
+      </div>
+
+      <article class="policy-card">
+        <nav class="toc" aria-label="Índice">
+          <p class="toc-title">Índice rápido</p>
+          <ul class="toc-list">
+            <li><a href="#es-intro">1. Descripción General</a></li>
+            <li><a href="#es-datos">2. Datos Tratados y Finalidades</a></li>
+            <li><a href="#es-permisos">3. Permisos de Android</a></li>
+            <li><a href="#es-terceros">4. Servicios de Terceros (AdMob)</a></li>
+            <li><a href="#es-seguridad">5. Seguridad y Almacenamiento</a></li>
+            <li><a href="#es-derechos">6. Retención, Eliminación y Derechos</a></li>
+            <li><a href="#es-menores">7. Privacidad de Menores</a></li>
+            <li><a href="#es-contacto">8. Cambios y Contacto</a></li>
+          </ul>
+        </nav>
+
+        <section id="es-intro">
+          <h2><span class="sec-num">1</span> Descripción General</h2>
+          <p>
+            En <strong>Carvalho Soft</strong> respetamos tu privacidad. Esta Política de Privacidad describe cómo la aplicación <strong>Moto Intercom</strong> (paquete <code>br.com.motointercom</code>) trata la información durante las sesiones de intercomunicación por voz mediante red local (Wi-Fi / Punto de Acceso) y dispositivos Bluetooth.
+          </p>
+        </section>
+
+        <section id="es-datos">
+          <h2><span class="sec-num">2</span> Datos Tratados y Finalidades</h2>
+          <ul>
+            <li><strong>Audio del micrófono (efímero):</strong> Capturado y procesado en tiempo real en la memoria del dispositivo (VOX, filtro de ruido y ganancia) y enviado únicamente por red local a los participantes conectados. Nunca se graba ni se guarda en servidores.</li>
+            <li><strong>Nombre, PIN de grupo e IP local:</strong> Compartidos exclusivamente dentro de la red local activa para descubrir al Piloto, mostrar la intensidad de señal (RSSI) y gestionar bloqueos temporales en memoria RAM durante la sesión.</li>
+            <li><strong>Preferencias locales:</strong> Solo idioma seleccionado (PT/EN/ES) y preferencia de diálogo de instrucciones en <code>SharedPreferences</code> (<code>allowBackup="false"</code>).</li>
+            <li><strong>Ubicación geográfica:</strong> No recopilamos, almacenamos ni transmitimos coordenadas GPS ni rutas.</li>
+          </ul>
+        </section>
+
+        <section id="es-permisos">
+          <h2><span class="sec-num">3</span> Permisos de Android</h2>
+          <p>
+            La app solicita permisos de micrófono (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>), Bluetooth (<code>BLUETOOTH_CONNECT</code>), red local y dispositivos cercanos (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>, <code>NEARBY_WIFI_DEVICES</code>, <code>ACCESS_FINE_LOCATION</code> exigido por Android para datos técnicos Wi-Fi), servicio en primer plano y notificaciones (<code>FOREGROUND_SERVICE</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code>) e Internet / <code>AD_ID</code> (red local y Google AdMob en la versión gratuita).
+          </p>
+        </section>
+
+        <section id="es-terceros">
+          <h2><span class="sec-num">4</span> Servicios de Terceros (Google AdMob)</h2>
+          <p>
+            La versión gratuita integra <strong>Google AdMob</strong>, que puede recopilar identificadores de publicidad de Android, dirección IP e interacciones con anuncios según la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>. La versión PRO no incluye publicidad ni inicializa AdMob.
+          </p>
+        </section>
+
+        <section id="es-seguridad">
+          <h2><span class="sec-num">5</span> Seguridad y Almacenamiento</h2>
+          <div class="callout warning">
+            <strong>Aviso sobre cifrado en red local</strong>
+            Los sockets locales TCP/UDP utilizados para audio en tiempo real no cuentan con cifrado de extremo a extremo. Utiliza la app únicamente en redes Wi-Fi privadas o puntos de acceso protegidos con contraseña.
+          </div>
+        </section>
+
+        <section id="es-derechos">
+          <h2><span class="sec-num">6</span> Retención, Eliminación y Derechos</h2>
+          <p>
+            No existen cuentas ni bases de datos en la nube. Puedes borrar las preferencias locales desde los ajustes de Android o desinstalar la aplicación, y gestionar el ID de publicidad en los ajustes de privacidad de Google/Android.
+          </p>
+        </section>
+
+        <section id="es-menores">
+          <h2><span class="sec-num">7</span> Privacidad de Menores</h2>
+          <p>
+            Moto Intercom está dirigido a usuarios adultos y no recopila intencionalmente datos de menores de 13 años (o edad mínima equivalente según la legislación local).
+          </p>
+        </section>
+
+        <section id="es-contacto">
+          <h2><span class="sec-num">8</span> Cambios y Contacto</h2>
+          <p>Podemos actualizar esta política periódicamente reflejando la nueva fecha en la parte superior.</p>
+          <div class="contact-box">
+            <div>
+              <strong>Carvalho Soft — Soporte y Privacidad</strong><br>
+              <span>Correo de contacto: <a href="mailto:carvalhosoft.support@gmail.com">carvalhosoft.support@gmail.com</a></span>
+            </div>
+            <a class="contact-cta" href="mailto:carvalhosoft.support@gmail.com?subject=Privacidad%20-%20Moto%20Intercom">Contactar por correo</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>Carvalho Soft</strong> &mdash; Moto Intercom (<code>br.com.motointercom</code>). Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var titles = {
+        pt: "Política de Privacidade",
+        en: "Privacy Policy",
+        es: "Política de Privacidad"
+      };
+      var dates = {
+        pt: "06 de Dezembro de 2026",
+        en: "December 6, 2026",
+        es: "06 de Diciembre de 2026"
+      };
+      var buttons = document.querySelectorAll(".lang-btn");
+      var panes = document.querySelectorAll(".lang-pane");
+      var heroTitle = document.getElementById("hero-title");
+      var heroDate = document.getElementById("hero-date");
+
+      function setLang(lang) {
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+        });
+        panes.forEach(function (pane) {
+          pane.classList.toggle("active", pane.id === "pane-" + lang);
+        });
+        if (titles[lang]) heroTitle.textContent = titles[lang];
+        if (dates[lang]) heroDate.textContent = dates[lang];
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLang(btn.dataset.lang);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
